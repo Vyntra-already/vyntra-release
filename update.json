@@ -1,0 +1,16 @@
+{
+  "appId": "my.vyntraapp.me.is.my.own",
+  "latestVersionName": "1.0.0",
+  "latestVersionCode": 1,
+  "releaseDate": "",
+  "message": "The Vyntra release channel is initialized. A verified APK will be published here when the next release is ready.",
+  "notes": [],
+  "releaseNotes": [],
+  "minSupportedVersionCode": 1,
+  "verification": "pending",
+  "apk": {
+    "url": "",
+    "sha256": "",
+    "size": 0
+  }
+}
